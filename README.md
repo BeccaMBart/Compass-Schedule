@@ -13,6 +13,12 @@ the end of Q4W8.
 
 **Q2W7 Wednesday — Review edits and record relationships. Frontend production build passed; curriculum manual checks teacher-attested.**
 
+**Manual classroom handoff (November 30, 2026):** Q2W7 is recorded complete;
+students resume the original browser/VS Code GUI workflow in Q2W8. See the
+[Q2W8 handoff](docs/Q2W8-handoff.md) for checked prerequisites, normal terminal
+startup, the corrected source-snapshot command, and Monday's starting boundary.
+No week 8 application implementation or completion is included in this check.
+
 Q2W7 Monday–Wednesday is teacher-verified and formally recorded complete on
 November 24, 2026. Application commit `1d733c4` preceded all three completion
 commands; each command passed its frontend build. Publication and current Git

@@ -35,7 +35,8 @@ LESSON_DETAILS="$(awk -F'|' -v id="$LESSON_ID" '
 }
 
 mkdir -p "$REPO_ROOT/tmp"
-OUTPUT_FILE="$REPO_ROOT/tmp/class-scheduler-context.txt"
+OUTPUT_FILE='/tmp/class-scheduler-context.txt'
+IDE_OUTPUT_FILE="$REPO_ROOT/tmp/class-scheduler-context.txt"
 
 {
   printf '%s current source\n' "$LESSON_ID"
@@ -50,7 +51,8 @@ OUTPUT_FILE="$REPO_ROOT/tmp/class-scheduler-context.txt"
     'frontend/*.json' 'frontend/*.html' 'frontend/*.js' \
     'frontend/src/*' 'scripts/*.sh' 'scripts/*.mjs' \
     'backend/*.py' 'backend/*.txt' 'backend/alembic.ini' \
-    compose.yaml Dockerfile .dockerignore .gitignore \
+    backend/alembic/script.py.mako \
+    compose.yaml Dockerfile .dockerignore .gitignore .env.example \
     'deploy/*.yaml' deploy/Caddyfile '.github/workflows/*' \
     | sort -u | while IFS= read -r course_file; do
       case "$course_file" in
@@ -64,4 +66,6 @@ OUTPUT_FILE="$REPO_ROOT/tmp/class-scheduler-context.txt"
     done
 } > "$OUTPUT_FILE"
 
+cp "$OUTPUT_FILE" "$IDE_OUTPUT_FILE"
 printf 'Created %s\n' "$OUTPUT_FILE"
+printf 'Matching IDE copy: %s\n' "$IDE_OUTPUT_FILE"

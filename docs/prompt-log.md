@@ -445,3 +445,66 @@ self-approval, or branch deletion is included.
 **Current/next:** Q2W7 Wednesday — Review edits and record relationships is the
 latest recorded completion. Q2W8 Monday — Add the Meeting record is next.
 All week 8 and later application work remains Backlog.
+
+
+## November 30, 2026 — Readiness for manual Q2W8 classroom work
+
+**Teacher request:** Ensure everything is ready to start Q2W8; Q2W7 should be
+complete and students will resume manual work for week 8.
+
+**Scope:** Readiness and classroom handoff only. Preserved the three completed
+Q2W7 records and verified remote main at 95d6ba5 (merged PR #20). Safely
+fast-forwarded local main from its older checkpoint and switched to it after
+checking identical source trees, carrying the pre-existing .gitignore change
+unchanged. No week 8 lesson branch, model, route, UI, migration, dependency, or
+completion record was created.
+
+**Observed checks:** Word guide and all Q2W8 extracts agree. Selected installed
+Node 22.23.5/Python 3.12.16; frontend build passed (26 modules, 409 ms); pip check
+found no broken requirements. PostgreSQL is healthy at q2w7_003 with no schema
+drift. Read-only API/SQL checks verified 3 rooms, 2 teachers, 2 courses, 2
+sections and the required fixtures/references; no data was changed.
+
+**Handoff repair:** scripts/classroom-context.sh previously wrote only to the
+repository tmp folder while the curriculum's open -R command points to /tmp.
+It now writes /tmp/class-scheduler-context.txt and keeps an identical IDE copy.
+Added the existing Alembic template and public placeholder .env.example to the
+source selection. Bash syntax and output/manifest checks passed; private .env,
+environments, dependency/build output, dumps, and logs are excluded. Finder
+itself was not launched; output path existence and content equality were checked.
+
+**Runtime preparation:** Initial inherited shell selected Node 26 and had no
+global python3.12 command. The existing documented activation commands selected
+the installed course versions. The stale Vite process on 5173 served HTML for
+/api/rooms; restarted this repository's confirmed process under Node 22 and
+verified JSON proxy responses and native Chrome rendering. An expired temporary
+Playwright helper was unavailable; native Chrome succeeded without any new
+project dependency. No interactive filter recheck is claimed for this audit.
+
+Stopped temporary API/frontend previews after validation so the teacher and
+students can start/control their own VS Code terminal processes. PostgreSQL and
+all records/volumes remain intact. [The handoff](Q2W8-handoff.md) records the
+normal startup commands and original GUI lesson sequence; it does not require
+Codex or temporary inspection helpers.
+
+**Changed paths:** scripts/classroom-context.sh, docs/Q2W8-handoff.md, README.md,
+docs/board.md, docs/prompt-log.md. No application or completion-script changes.
+Readiness changes are prepared for review; no new commit, push, PR, or merge was
+performed in this preparation record. The personal .gitignore change is not
+part of the handoff repair.
+
+**Next:** Q2W8 Monday — Add the Meeting record. Teacher chooses one active term
+in preparation for Monday's dependent configuration; no term was invented here.
+Q2W7 student/Thursday–Friday gradebook evidence remains unreported in the repo;
+this readiness audit does not fabricate it or automatically complete Q2W8.
+
+
+### Handoff publication authorization
+
+After reviewing the preparation, the teacher selected “Publish the handoff
+repair (Recommended)”. Authorized scope: five handoff-only files on
+readiness/q2w8-handoff from main at 95d6ba5, followed by commit, push, PR, normal
+merge subject to repository checks, and return to updated main. The personal
+.gitignore change remains excluded. No week 8 lesson branch or application
+implementation is included. The actual PR/merge result is verified separately
+after publication rather than being inferred from local checks.
