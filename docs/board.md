@@ -3,6 +3,7 @@
 
 **Current lesson:** Q2W7 Wednesday — Review edits and record relationships (completion recorded)
 **Build status:** Q2W7 Wednesday: frontend production build passed; manual checks teacher-attested.
+**Classroom handoff:** November 30 readiness recheck passed; students resume the original manual workflow for Q2W8. See [handoff](Q2W8-handoff.md). Week 8 remains Backlog until its live lessons.
 **Rule:** Future features remain in Backlog. A task moves to Done only after reviewed evidence exists.
 
 ## Backlog
