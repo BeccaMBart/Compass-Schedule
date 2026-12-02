@@ -1,4 +1,4 @@
-from typing import Annotated
+from typing import Annotated, Literal
 
 from pydantic import BaseModel, ConfigDict, Field
 
@@ -49,3 +49,29 @@ class SectionWrite(InputModel):
 class SectionRead(SectionWrite):
     model_config = ConfigDict(from_attributes=True)
     id: int
+
+
+class TermRead(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+    id: int
+    name: str
+    is_active: bool
+
+
+class MeetingWrite(InputModel):
+    term_id: PositiveInteger
+    section_id: PositiveInteger
+    room_id: PositiveInteger
+    weekday: Literal[
+        "Monday",
+        "Tuesday",
+        "Wednesday",
+        "Thursday",
+        "Friday",
+    ]
+    period_id: Literal["P1", "P2", "P3"]
+
+
+class MeetingRead(MeetingWrite):
+    id: int
+    teacher_id: int
