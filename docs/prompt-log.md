@@ -508,3 +508,14 @@ merge subject to repository checks, and return to updated main. The personal
 .gitignore change remains excluded. No week 8 lesson branch or application
 implementation is included. The actual PR/merge result is verified separately
 after publication rather than being inferred from local checks.
+
+### Q2W8 Monday — Completion Record
+
+**Curriculum task:** Add the Meeting record
+**Curriculum acceptance target:** The meeting record refers to valid IDs; invalid days, periods, or missing records are rejected.
+**Recorded on:** 2026-12-02
+**Manual checks:** Teacher-attested by invoking this command; browser behavior was not independently verified by the script.
+**Automated check:** Frontend `npm run build` passed during this invocation.
+**Frontend Git status:** No uncommitted frontend changes detected.
+**Git push:** Not verified by this script.
+**Scope:** Only this daily lesson is recorded. Other curriculum checks remain teacher-attested, and unrelated weekly cards are unchanged.
