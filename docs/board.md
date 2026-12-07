@@ -1,12 +1,13 @@
 
 # Class Scheduler — Classroom Task Board
 
-**Current lesson:** Q2W7 Wednesday — Review edits and record relationships (completion recorded)
-**Build status:** Q2W7 Wednesday: frontend production build passed; manual checks teacher-attested.
+**Current lesson:** Q2W8 Monday — Add the Meeting record (completion recorded)
+**Build status:** Q2W8 Monday: frontend production build passed; manual checks teacher-attested.
 **Classroom handoff:** November 30 readiness recheck passed; students resume the original manual workflow for Q2W8. See [handoff](Q2W8-handoff.md). Week 8 remains Backlog until its live lessons.
 **Rule:** Future features remain in Backlog. A task moves to Done only after reviewed evidence exists.
 
 ## Backlog
+
 
 All cards below are **future work**, not current implementation or verified functionality. Their owners will be assigned when the relevant lessons begin.
 
@@ -49,6 +50,7 @@ No implementation task is currently in progress.
 - **Evidence:** Teacher previously reported browser and build success; final task-board/Git evidence review remains pending.
 
 ## Done
+
 
 ### Q2W3 Monday, November 9, 2026 — Add Two Room Records
 
@@ -344,6 +346,17 @@ The records are local demonstration data. No forms, database, API, persistence, 
 - **Branch/base:** lesson/q2w7-mon from merged main edfae78. The existing
   instruction-file ignore change is preserved separately in .gitignore.
 - **Next curriculum assignment:** Q2W8 Monday — Add the Meeting record.
+
+### Q2W8 Monday — Completion Record
+
+**Curriculum task:** Add the Meeting record
+**Curriculum acceptance target:** The meeting record refers to valid IDs; invalid days, periods, or missing records are rejected.
+**Recorded on:** 2026-12-02
+**Manual checks:** Teacher-attested by invoking this command; browser behavior was not independently verified by the script.
+**Automated check:** Frontend `npm run build` passed during this invocation.
+**Frontend Git status:** No uncommitted frontend changes detected.
+**Git push:** Not verified by this script.
+**Scope:** Only this daily lesson is recorded. Other curriculum checks remain teacher-attested, and unrelated weekly cards are unchanged.
 
 ## Blocked
 
